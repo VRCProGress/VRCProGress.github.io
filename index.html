@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRC-PROgress — VRC Pro, PROgressing again</title>
+<meta name="description" content="VRC Pro in virtual reality, with ghost cars, lap telemetry, track walk, a built-in track designer and drift mode. Built by enthusiasts.">
+<meta property="og:title" content="VRC-PROgress: VRC Pro, PROgressing again">
+<meta property="og:description" content="Virtual reality, ghost cars, lap analysis, track walk and drift for VRC Pro.">
+<meta property="og:image" content="https://vrcprogress.github.io/img/rostrum.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0B0D">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="VRC-PROgress home">
+      <img src="img/logo.png" alt="" width="34" height="34">
+      <span>VRC-PRO<b>GRESS</b></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#intro">Story</a>
+      <a href="#video">Video</a>
+      <a href="#vr">VR</a>
+      <a href="#ghosts">Ghosts</a>
+      <a href="#analysis">Analysis</a>
+      <a href="#walk">Track walk</a>
+      <a href="#drift">Drift</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <img src="img/hero.jpg" alt="" width="1500" height="953">
+      <div class="hero-vignette"></div>
+    </div>
+    <div class="wrap hero-content">
+      <span class="pill"><i class="dot"></i> Unofficial community mod for VRC Pro</span>
+      <h1>VRC Pro,<br><em>PROgressing again.</em></h1>
+      <p class="hero-lead">Step onto the rostrum in true 3D virtual reality, chase your own ghost car, inspect every corner with live telemetry, and build your own drift circuits.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#video">Watch the trailer</a>
+        <a class="btn btn-ghost" href="#intro">Read the story</a>
+      </div>
+      <ul class="hero-specs" aria-label="Key features">
+        <li><span>VR</span> OpenXR 6DoF</li>
+        <li><span>GHOSTS</span> Multi-lap replay</li>
+        <li><span>DATA</span> Live telemetry</li>
+        <li><span>DRIFT</span> Track designer</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section surface-1 intro-band" id="intro">
+    <div class="wrap intro-grid intro-stretch">
+      <div class="reveal intro-left">
+        <span class="eyebrow">Why we built this</span>
+        <h2>Because VRC-Pro deserves to <em>keep evolving.</em></h2>
+        <figure class="intro-photo">
+          <img loading="lazy" src="img/rostrum.jpg" alt="Driver's view from the rostrum overlooking an outdoor asphalt RC racing circuit with grandstands and spectators" width="1280" height="720">
+        </figure>
+      </div>
+      <div class="intro-copy reveal">
+        <p class="lead-copy">First and foremost, we want to express our sincere gratitude and admiration to the original founder and project lead, the creators of VRC Pro, and everyone who contributed to building it. You did an incredible job!</p>
+        <p>VRC Pro remains, in our eyes, one of the greatest RC racing simulators ever created. The realism, driving experience, physics and attention to detail that went into VRC Pro are what make it such an exceptional simulator. Its quality is a testament to the talent, dedication and vision of the people behind it.</p>
+        <p>Over time, software and technology have opened up new possibilities, allowing us to turn what were once only wishes and dreams into reality. We believe VRC Pro deserves to benefit from these advances, bringing new ways to experience, enjoy and improve the simulator.</p>
+        <p><strong>VRC-PROgress</strong> was created to make that vision a reality.</p>
+        <p>Our goal is to bring new life to this incredible simulator by adding modern features, new possibilities and a richer racing experience, while preserving everything that made the original so special.</p>
+        <div class="integrity-box">
+          <strong>Built with respect &amp; fair play</strong>
+          <p>We have the utmost respect for the original creators, their work and the integrity of VRC Pro.</p>
+          <p>VRC-PROgress does not modify the game's files, alter its internal behaviour or bypass any security or protection mechanisms. It loads alongside VRC Pro and adds its features while the game is running.</p>
+          <p>This means no game modifications, no hidden advantages and absolutely no cheats. (Drift Mode changes how the car drives, so it only works offline.)</p>
+          <p>Fair play is a fundamental principle of this project. Every feature is designed to enhance the experience without compromising the integrity of online racing. We want everyone to enjoy these improvements while competing on equal terms.</p>
+        </div>
+        <div class="intro-stats">
+          <div><strong>Real 3D</strong><span>Quest 3 &amp; mobile VR</span></div>
+          <div><strong>Fair Play</strong><span>No cheats. Safe online racing.</span></div>
+          <div><strong>Train · Race · Improve</strong><span>VR · Telemetry · Ghost Car · Drift &amp; much more</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-2" id="video">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">01 / Showcase</span>
+        <h2>See it in motion</h2>
+        <p class="sub">Jump straight to any feature in the full trailer below. (Sorry — we're better at programming than editing promo videos!) Keep in mind that a flat video can never truly convey what VR feels like.</p>
+      </div>
+      <div class="cinema reveal">
+        <video id="mainVideo" controls preload="none" playsinline poster="img/rostrum.jpg" width="1280" height="720">
+          <source src="video/vrc-progress.mp4" type="video/mp4">
+          Your browser can't play this video. <a href="video/vrc-progress.mp4">Download it</a> instead.
+        </video>
+      </div>
+      <div class="chapters reveal" id="chapters" aria-label="Video chapters"></div>
+    </div>
+  </section>
+
+  <section class="section surface-1" id="vr">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">02 / Virtual Reality</span>
+        <h2>Don't watch the race. <em>Be there.</em></h2>
+        <p class="sub">Stand on the rostrum with your transmitter in hand and the entire circuit below you in true stereoscopic depth.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento-wide card reveal">
+          <div class="media-box">
+            <video class="loop" muted loop playsinline preload="none" poster="img/v2_rostrum.jpg" data-src="clips/v2_rostrum.mp4" aria-label="Walking through the paddock and climbing the stairs up to the rostrum in VR"></video>
+            <span class="media-tag">ROSTRUM VIEW · 3D</span>
+          </div>
+          <div class="card-body row-split">
+            <div>
+              <h3>True scale from the driver's stand</h3>
+              <p>Walk out of the pits, climb the stairs and look down at the circuit with real depth perception. Braking points, jump landings and apexes feel completely natural.</p>
+            </div>
+            <span class="stat-chip">6DoF Head Tracking</span>
+          </div>
+        </article>
+
+        <article class="card card-accent reveal">
+          <div class="media-box slider" data-slider>
+            <img class="slide active" loading="lazy" src="img/driver_card.jpg" alt="A driver wearing a Meta Quest 3 and holding a Sanwa MT-4 RC transmitter" width="1200" height="675">
+            <img class="slide" loading="lazy" src="img/v2_quest_controllers.jpg" alt="Meta Quest Touch Plus VR controllers" width="1200" height="675">
+            <img class="slide" loading="lazy" src="img/rostrum.jpg" alt="Driver's view from the rostrum in VR with an RC transmitter" width="1200" height="675">
+            <span class="media-tag orange">PC VR · BEST EXPERIENCE</span>
+            <button class="slide-btn prev" type="button" aria-label="Previous image">&lsaquo;</button>
+            <button class="slide-btn next" type="button" aria-label="Next image">&rsaquo;</button>
+            <div class="slide-dots" aria-hidden="true"></div>
+          </div>
+          <div class="card-body grow">
+            <h3>Immersive VR experience</h3>
+            <p>Get the full experience with Meta Quest 3 and other compatible PC VR headsets.</p>
+            <p>Connect your headset to your Windows PC via USB or Wi-Fi using Meta Quest Link, Air Link or Virtual Desktop. Powered by OpenXR, enjoy true stereoscopic 3D, natural depth perception and a fully immersive trackside experience.</p>
+            <p>With Quest Touch controllers, you can interact naturally with menus, car components and floating panels, customize your virtual environment and move seamlessly between VR and flat-screen mode.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="media-box slider" data-slider>
+            <img class="slide active" loading="lazy" src="img/driver_phone_card.jpg" alt="A driver wearing a strapped Cardboard VR viewer with a smartphone inside and holding an RC transmitter" width="1200" height="675">
+            <img class="slide" loading="lazy" src="img/v2_phone_viewer.jpg" alt="An affordable mobile VR headset viewer with head strap" width="1200" height="675">
+            <span class="media-tag">PHONE VR · ACCESSIBLE ALTERNATIVE</span>
+            <button class="slide-btn prev" type="button" aria-label="Previous image">&lsaquo;</button>
+            <button class="slide-btn next" type="button" aria-label="Next image">&rsaquo;</button>
+            <div class="slide-dots" aria-hidden="true"></div>
+          </div>
+          <div class="card-body grow">
+            <h3>No PC VR headset?</h3>
+            <p>You can still experience the simulator in virtual reality using your smartphone and an affordable (~15 €) mobile VR viewer.</p>
+            <p>Simply place your phone in the viewer, connect it to the same Wi-Fi network as your PC and activate Phone VR mode in the launcher. Your phone tracks your head movements in real time, putting you right on the rostrum while keeping both hands free for your RC transmitter.</p>
+            <p>While Phone VR offers a convenient way to experience the simulator, <strong>a dedicated PC VR headset delivers a significantly more immersive, comfortable and complete experience.</strong></p>
+          </div>
+        </article>
+
+        <article class="bento-wide card reveal">
+          <div class="split-card">
+            <div class="media-box">
+              <video class="loop" muted loop playsinline preload="none" poster="img/v2_garage.jpg" data-src="clips/v2_garage.mp4" aria-label="Leaning close to inspect the nitro RC car in the garage workshop in VR"></video>
+              <span class="media-tag">GARAGE &amp; PIT</span>
+            </div>
+            <div class="card-body center-copy">
+              <span class="eyebrow">Hands-on</span>
+              <h3>Reach out and inspect your car</h3>
+              <p>Point at your car with the VR controller to turn it around, look underneath and lean right up to the chassis — all without taking the headset off.</p>
+              <img class="inline-ctrl-img" loading="lazy" src="img/v2_quest_controllers.jpg" alt="Meta Quest Touch controllers" width="1200" height="675">
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-2" id="ghosts">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">03 / Ghost Cars</span>
+        <h2>Your toughest rival is yourself.</h2>
+        <p class="sub">Every lap is automatically recorded and can be replayed as a translucent ghost car on the track, allowing you to compare your driving and push your limits.</p>
+      </div>
+
+      <div class="showcase-card reveal">
+        <video class="loop" muted loop playsinline preload="none" poster="img/v2_ghost.jpg" data-src="clips/v2_ghost.mp4" aria-label="A blue RC car racing beside a ghost car on the carpet circuit"></video>
+        <div class="showcase-overlay">
+          <span class="media-tag orange">REAL-TIME REPLAY</span>
+          <p>Race against your personal best, compare different setups or challenge your fastest laps in real time.</p>
+        </div>
+      </div>
+
+      <div class="grid-4 reveal">
+        <div class="mini-card" style="--accent:#FF7A00">
+          <span class="mini-num">01</span>
+          <h3>Best Lap</h3>
+          <p>Race against your fastest recorded lap and keep pushing for a new personal best.</p>
+        </div>
+        <div class="mini-card" style="--accent:#7ED957">
+          <span class="mini-num">02</span>
+          <h3>Shortest Line</h3>
+          <p>Follow your most efficient racing line and find new ways to improve your cornering.</p>
+        </div>
+        <div class="mini-card" style="--accent:#35C8E8">
+          <span class="mini-num">03</span>
+          <h3>Race Ghost</h3>
+          <p>Replay a complete race run, from the starting signal to the chequered flag.</p>
+        </div>
+        <div class="mini-card" style="--accent:#F2C230">
+          <span class="mini-num">04</span>
+          <h3>Friends</h3>
+          <p>Share and load ghost laps from other drivers. Compare performance and settle the competition on the track.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-1" id="analysis">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">04 / Lap Analysis</span>
+        <h2>Every lap tells a story.</h2>
+        <p class="sub">Understand every detail of your performance. Compare laps, analyse racing lines and track your telemetry to discover where you gain time and where there's room to improve.</p>
+      </div>
+
+      <div class="dashboard reveal" id="view" role="tabpanel" aria-live="polite">
+        <div class="dash-bar">
+          <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div class="dash-tabs" role="tablist" aria-label="Analysis views" id="tabs"></div>
+          <span class="dash-status">LIVE</span>
+        </div>
+        <div class="dash-content">
+          <div class="dash-img" id="dashMedia">
+            <img id="view-img" src="img/v2_telemetry.jpg" alt="Two laps compared on the circuit map with their graphs">
+            <video id="view-vid" muted loop playsinline preload="none" hidden></video>
+          </div>
+          <div class="dash-info">
+            <span class="eyebrow" id="dashEyebrow">TELEMETRY</span>
+            <h3 id="view-title">Compare Laps</h3>
+            <p id="view-text">Compare your laps against your personal best or another driver's. Analyse braking points, steering input and speed differences to see exactly where time is gained or lost.</p>
+            <div id="under"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-2" id="walk">
+    <div class="wrap split-section">
+      <div class="reveal">
+        <span class="eyebrow">05 / Track Walk</span>
+        <h2>Know the track before you race.</h2>
+        <p class="sub">Step down from the rostrum and explore the circuit from a driver's perspective, right at ground level.</p>
+        <p>Walk the entire circuit and get familiar with every corner, kerb, elevation change and tricky section. Discover blind entries, tight hairpins and the layout of the track up close, either in VR or on your monitor. Get to know the circuit before you even start your first lap.</p>
+      </div>
+      <div class="media-card reveal">
+        <div class="media-box">
+          <video class="loop" muted loop playsinline preload="none" poster="img/v2_trackwalk.jpg" data-src="clips/v2_trackwalk.mp4" aria-label="Ground-level view of an outdoor RC circuit during track walk"></video>
+          <span class="media-tag">TRACK WALK</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-1" id="drift">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">06 / Track Designer &amp; Drift</span>
+        <h2>Draw it. <em>Drive it.</em></h2>
+        <p class="sub">Design your own circuit with the built-in track editor, then jump straight behind the wheel and bring your creation to life.</p>
+      </div>
+
+      <div class="pair-media">
+        <figure class="media-card reveal">
+          <div class="media-box">
+            <video class="loop" muted loop playsinline preload="none" poster="img/v2_designer.jpg" data-src="clips/v2_designer.mp4" aria-label="Custom drift track layout being edited in the built-in track designer"></video>
+            <span class="media-tag orange">BUILT-IN DESIGNER</span>
+          </div>
+          <figcaption>Create circuits your way. Design tight and technical layouts or wide, flowing tracks. Experiment with different configurations, refine your corners and build the perfect track for your driving style.</figcaption>
+        </figure>
+        <figure class="media-card reveal">
+          <div class="media-box">
+            <video class="loop" muted loop playsinline preload="none" poster="img/v2_drift.jpg" data-src="clips/v2_drift.mp4" aria-label="An RC car drifting sideways through a custom asphalt circuit with cones"></video>
+            <span class="media-tag">DRIFT MODE</span>
+          </div>
+          <figcaption>Take it sideways. Master your angle, link corners with smooth transitions and follow on-track drift markings — clipping points, transition zones and guide cones — to push your score higher. Find your rhythm, chase the perfect drift and always leave room for one more lap.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-2" id="launcher">
+    <div class="wrap launcher-grid">
+      <div class="reveal">
+        <span class="eyebrow">07 / Launcher</span>
+        <h2>Everything you need. One simple launcher.</h2>
+        <p class="sub">Easy to install, safe to use and designed to make your VRC Pro experience better. Access all your tools, settings and telemetry from one convenient desktop application.</p>
+        <ul class="check-list">
+          <li><strong>Safe &amp; simple installation</strong> — Get VRC-PROgress up and running in seconds with no complicated setup — just copy and paste.</li>
+          <li><strong>RC transmitter configuration</strong> — Configure and manage your transmitter directly from the launcher, without relying on additional software.</li>
+          <li><strong>Built-in telemetry viewer</strong> — Review your practice sessions, analyse your driving data and track your progress.</li>
+          <li><strong>Integrated shortcuts</strong> — Trigger the marshal, manage game functions and use essential keyboard shortcuts directly through your transmitter, without needing external tools like JoyToKey.</li>
+          <li><strong>Everything in one place</strong> — Manage VR, Ghost Cars, Lap Analysis, Drift Mode, cars, tracks and your settings from one desktop hub.</li>
+        </ul>
+      </div>
+      <div class="window-frame reveal">
+        <div class="dash-bar">
+          <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="dash-title">VRC-PROgress Launcher</span>
+          <span class="dash-status muted">v0.3</span>
+        </div>
+        <img loading="lazy" src="img/v2_launcher.jpg" alt="The VRC-PROgress launcher home screen showing VR toggle, last track Lostallo 4 and What's new in 0.3">
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-1" id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">08 / Gallery</span>
+        <h2>Snapshots from the track</h2>
+      </div>
+      <div class="gallery-grid reveal" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="section surface-2" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">09 / FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-cols reveal">
+        <div class="accordion">
+          <details>
+            <summary>01. Is VRC-PROgress available to download?</summary>
+            <p>Not publicly yet. We are currently discussing how to publish it and working towards making it available to the community. Leave us your email and we'll let you know when it's ready.</p>
+          </details>
+          <details>
+            <summary>02. Is VRC-PROgress free?</summary>
+            <p>Yes! VRC-PROgress is completely free. Our goal is to bring new possibilities to the VRC Pro community and make them accessible to everyone.</p>
+          </details>
+          <details>
+            <summary>03. How do I install it?</summary>
+            <p>There is no traditional installer. Simply copy two files and one folder into your VRC Pro installation directory. That's all you need to get started.</p>
+          </details>
+          <details>
+            <summary>04. How do I turn it off or uninstall it?</summary>
+            <p>You can disable it anytime from the launcher, or simply delete the two files and the folder you copied. Your VRC Pro installation, cars, tracks and setups remain completely untouched.</p>
+          </details>
+          <details>
+            <summary>05. Does it work with the Steam version of VRC Pro?</summary>
+            <p>Yes. VRC-PROgress works with both the standalone version from the official VRC Pro website and the Steam edition.</p>
+          </details>
+          <details>
+            <summary>06. Does it work with all VRC Pro cars and tracks?</summary>
+            <p>Yes. VRC-PROgress is designed to work with all cars and tracks available in VRC Pro.</p>
+          </details>
+          <details>
+            <summary>07. Do I need a VR headset?</summary>
+            <p>No. You can use VRC-PROgress on a regular monitor and enjoy many of its features without a VR headset. However, VR is recommended if you want to experience the simulator at its full potential.</p>
+          </details>
+          <details>
+            <summary>08. Which VR headsets are supported?</summary>
+            <p>VRC-PROgress is designed for OpenXR-compatible PC VR headsets. Development and testing have focused primarily on Meta Quest 3, but other Meta Quest models are also supported. You can connect your headset via USB or Wi-Fi.</p>
+          </details>
+          <details>
+            <summary>09. Can it run directly on Meta Quest without a PC?</summary>
+            <p>No. VRC Pro is a Windows simulator, so it runs on your PC (Windows 10 or 11, 64-bit) and streams the image to your headset through Meta Quest Link, Air Link, Virtual Desktop or SteamVR.</p>
+          </details>
+          <details>
+            <summary>10. Should I use a cable or Wi-Fi?</summary>
+            <p>Both work. A USB cable is usually the most stable option. Over Wi-Fi, a good 5 GHz or 6 GHz network is recommended.</p>
+          </details>
+          <details>
+            <summary>11. Can I use my smartphone for VR?</summary>
+            <p>Yes. You can use your smartphone with a compatible Cardboard-style VR headset. Your phone and PC need to be connected to the same Wi-Fi network. The phone provides head tracking, allowing you to look around the virtual environment. It's a more accessible alternative, although the experience is not as immersive as using a dedicated VR headset.</p>
+          </details>
+        </div>
+        <div class="accordion">
+          <details>
+            <summary>12. Can I switch between VR and monitor mode?</summary>
+            <p>Yes. You can switch between VR and regular monitor mode, depending on how you want to use the simulator.</p>
+          </details>
+          <details>
+            <summary>13. How do I use the menus and pit table while holding my RC transmitter?</summary>
+            <p>You can keep using your normal mouse on the desk without taking the headset off, or pick up a VR controller to point and click on floating panels and car parts.</p>
+          </details>
+          <details>
+            <summary>14. Will I get motion sickness in VR?</summary>
+            <p>While driving from the rostrum, almost never — you stand still in one place just like at a real RC track, which feels very natural even for first-time VR users. During Track Walk, however, moving around the circuit can cause some motion sickness if you are sensitive to it.</p>
+          </details>
+          <details>
+            <summary>15. If my PC runs VRC Pro well, will it run it in VR?</summary>
+            <p>Not necessarily. VR draws the picture once for each eye and needs a high, steady frame rate, so it asks more of your PC than playing on a monitor. For a PC VR headset, we recommend a PC that can run VRC Pro smoothly at 4K (3840 × 2160). A powerful dedicated graphics card is recommended.</p>
+          </details>
+          <details>
+            <summary>16. How sharp is it on Quest 3?</summary>
+            <p>Meta Quest 3 displays 2064 × 2208 pixels per eye. In VRC-PROgress, sharpness depends mainly on the game resolution you choose in the VR settings. We recommend 4K (3840 × 2160), which takes full advantage of the Quest 3 lenses.</p>
+          </details>
+          <details>
+            <summary>17. What if VR doesn't run smoothly?</summary>
+            <p>Try a lower headset refresh rate or a lower game resolution. The mod can also match the game to the headset's refresh rate, which makes head movements smoother.</p>
+          </details>
+          <details>
+            <summary>18. Can I use my RC transmitter?</summary>
+            <p>Yes. VRC-PROgress supports USB RC radio adapters. For the best experience, we recommend an adapter with multiple channels. If your adapter only has two channels, check out our <a class="accent-link" href="guide-4ch.html">guide to expanding it to four</a>.</p>
+          </details>
+          <details>
+            <summary>19. Can I assign transmitter buttons to game shortcuts?</summary>
+            <p>Yes. You can assign transmitter buttons to shortcuts such as calling the marshal and other useful game functions. No additional software like JoyToKey is required. A multi-channel USB adapter is recommended to make the most of this feature.</p>
+          </details>
+          <details>
+            <summary>20. Can I use it while racing online?</summary>
+            <p>Yes. Drift Mode is the only feature that changes how the car drives, and it is locked online. VRC-PROgress is not made to give anyone an advantage.</p>
+          </details>
+          <details>
+            <summary>21. Is VRC-PROgress officially part of VRC Pro?</summary>
+            <p>No. VRC-PROgress is an independent project developed by RC enthusiasts. It is not an official VRC Pro product, nor is it affiliated with or endorsed by its creators.</p>
+          </details>
+          <details>
+            <summary>22. Will VRC-PROgress receive future updates?</summary>
+            <p>Absolutely. VRC-PROgress is an ongoing project. We plan to continue improving existing features, introducing new tools and exploring new ways to get even more out of VRC Pro.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-1" id="about">
+    <div class="wrap intro-grid intro-stretch">
+      <div class="reveal intro-left">
+        <span class="eyebrow">10 / About the project</span>
+        <h2>More than five years making PRO<span class="accent-text">gress</span>. <span class="muted-text">A new era ahead.</span></h2>
+      </div>
+      <div class="intro-copy reveal">
+        <p class="lead-copy">VRC-PROgress started more than five years ago with one person, a plain text editor and a simple idea: improve an already exceptional RC racing simulator. Yes — writing code completely by hand, even if that almost feels like the Stone Age now.</p>
+        <p>We are an international team of RC enthusiasts based in Europe, the United States and South Korea, with a common passion for radio-controlled racing.</p>
+        <p>For years, we have been coding to turn this vision into reality. Then AI arrived, and the pace of development changed dramatically. Ideas that once required enormous amounts of time and effort can now be explored, developed and improved at an entirely different speed.</p>
+        <p>AI has become a powerful tool in our workflow, allowing us to experiment more, solve problems faster and push the project further than ever before.</p>
+        <p>In one way or another, the evolution of this game is now unstoppable. We believe in embracing these new possibilities to develop new features through legitimate means, without cracking or compromising the original game.</p>
+        <p>Our goal is simple: honour the foundation VRC Pro built, preserve everything that makes it special, and explore what can come next.</p>
+        <p class="tagline-strong">Built on passion. Accelerated by technology. Driven by what's next.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="intro-cta-line reveal">And this is only the beginning. <em>We have much more in mind.</em></p>
+      <div class="intro-photo next-video reveal">
+        <video class="loop" muted loop playsinline preload="none" poster="img/v2_f1.jpg" data-src="clips/v2_f1.mp4" aria-label="A red Formula 1 RC car racing past custom VRC-PROgress trackside billboards"></video>
+        <span class="media-tag orange">WHAT'S NEXT</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface-2" id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">11 / How it works</span>
+        <h2>A new layer on top of VRC Pro.</h2>
+        <p class="sub">VRC-PROgress runs alongside the original VRC Pro without modifying any game files. It works with the simulator's graphics output in real time as each frame is drawn, allowing new 3D views, visual layers and interactive tools to be added cleanly.</p>
+      </div>
+      <div class="how-grid reveal">
+        <article class="mini-card" style="--accent:#FF7A00">
+          <h3>Stereoscopic VR</h3>
+          <p>VRC-PROgress generates the additional eye view required for stereoscopic 3D, allowing the simulator to be experienced through a compatible OpenXR headset.</p>
+        </article>
+        <article class="mini-card" style="--accent:#35C8E8">
+          <h3>Ghost Cars</h3>
+          <p>Recorded laps can be rendered as translucent cars directly on the circuit. This lets you race against previous laps, compare different driving sessions and analyse your performance.</p>
+        </article>
+        <article class="mini-card" style="--accent:#7ED957">
+          <h3>Racing Lines &amp; Visual Overlays</h3>
+          <p>Additional visual information can be displayed over the simulator, including racing lines and colour-coded sections that help you understand your driving.</p>
+        </article>
+        <article class="mini-card" style="--accent:#F2C230">
+          <h3>Telemetry &amp; In-View Panels</h3>
+          <p>Driving information can be presented through configurable panels, giving you access to lap times, track information and telemetry while you drive.</p>
+        </article>
+        <article class="mini-card" style="--accent:#A78BFA">
+          <h3>Drift Tools</h3>
+          <p>Dedicated tools add new ways to practise and analyse drifting, extending the simulator beyond conventional circuit racing.</p>
+        </article>
+      </div>
+      <p class="how-foot reveal">All features are managed through the VRC-PROgress launcher, which brings the different tools and settings together in one place.</p>
+    </div>
+  </section>
+
+  <section class="section surface-1" id="join">
+    <div class="wrap intro-grid">
+      <div class="reveal">
+        <span class="eyebrow">12 / Join the project</span>
+        <h2>Want to be part of it?</h2>
+      </div>
+      <div class="intro-copy reveal">
+        <p class="lead-copy">The future of VRC-PROgress is being built right now, and we'd love to have more people involved.</p>
+        <p>We're always interested in hearing from people who share our passion for RC racing and want to help take the project further.</p>
+        <p>Whether you're an experienced VRC Pro racer, a developer, a designer or simply someone who enjoys testing new ideas, there are many ways to contribute.</p>
+        <p>You could help us test new features, report issues, share feedback, improve the user experience or bring your own skills and ideas to the project.</p>
+        <p>You don't need to be a developer to make a difference. A fresh perspective and a genuine interest in the simulator are already valuable.</p>
+        <p class="tagline-strong">Have something to contribute? <a class="accent-link" href="#contact">We'd love to hear from you.</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-band" id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <img src="img/logo.png" alt="" width="96" height="96">
+        <div class="contact-copy">
+          <span class="eyebrow dark">Join the track</span>
+          <h2>Come and race with us</h2>
+          <p>Share our passion, want early updates, or ready to help test? Drop us a line.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-dark" href="mailto:vrcprogress@proton.me">vrcprogress@proton.me</a>
+          <button class="btn btn-outline-dark" id="copyEmail" type="button" data-email="vrcprogress@proton.me">Copy email</button>
+        </div>
+        <div class="contact-comments">
+          <p>Questions? Ideas?... Just write.</p>
+          <div id="hakanai-connect" class="comments-box"></div>
+          <script async src="https://connect.hakanai.io/embed.js" data-key="d1ceb7ec-6ffa-4264-85ab-aa393e98a429" data-page-id="guestbook"></script>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>Unofficial fan project. Not affiliated with VRC Pro.</p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <figure class="lightbox-fig">
+    <img id="lbImg" src="img/logo.png" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <div class="lb-actions">
+    <button class="btn btn-ghost" id="lbPrev" type="button">&larr; Previous</button>
+    <button class="btn btn-ghost" id="lbNext" type="button">Next &rarr;</button>
+    <button class="btn btn-primary" id="lbClose" type="button">Close</button>
+  </div>
+</dialog>
+
+<script src="page.js"></script>
+<script data-goatcounter="https://vrcprogress.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
